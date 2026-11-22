@@ -1,0 +1,20 @@
+# Compiled binaries (extensionless executables)
+*
+!*/
+!*.*
+!Makefile
+!makefile
+!README
+!LICENSE
+
+# Build artifacts
+*.o
+*.out
+*.exe
+*.a
+*.so
+*.dylib
+*.dSYM/
+
+# macOS
+.DS_Store
